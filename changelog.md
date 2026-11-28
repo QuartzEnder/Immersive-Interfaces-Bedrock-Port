@@ -1,12 +1,14 @@
 # Shrimp's Immersive Interfaces changelog
 
 
-## Version 0.9.1
+## Version 0.10.0
 
 ### New Features
 
 - the regular and bundle tooltip have been replaced by custom ones, so as to bring the java pack's tooltips
-- added controller button mappings for the recipe book toggle in the furnace screen. You need to press L3
+- added several keyboard and controller shortcuts:
+  - open/close the recipe book in the loom, stonecutter, brewing stand, furnace, blast furnace and smoker: right or left trigger on controller and TAB on keyboard
+  - disable animations in the stonecutter: R3 or L3 on controller, B (or whatever your emotes are bound to) on keyboard
 
 ### Feature Changes
 

@@ -146,6 +146,58 @@
         "$pressed_no_hover_texture": "textures/ui/recipe/furnace/paper",
         "$recipe_book_size":[31,41]
       }
+    ],
+    "$button_mappings": [
+      {
+        "from_button_id": "button.menu_select",
+        "to_button_id": "button.menu_select",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.menu_ok",
+        "to_button_id": "button.menu_ok",
+        "mapping_type": "focused"
+      },
+      {
+        "from_button_id": "button.controller_back",
+        "to_button_id": "button.controller_back",
+        "mapping_type": "focused",
+        "ignored": "(not $allow_controller_back_button_mapping)"
+      },
+      {
+        "ignored": "(not $enable_directional_toggling)",
+        "from_button_id": "button.menu_left",
+        "to_button_id": "$toggle_off_button",
+        "mapping_type": "pressed",
+        "input_mode_condition": "gamepad"
+      },
+      {
+        "ignored": "(not $enable_directional_toggling)",
+        "from_button_id": "button.menu_right",
+        "to_button_id": "$toggle_on_button",
+        "mapping_type": "pressed",
+        "input_mode_condition": "gamepad"
+      },
+      {
+        "ignored": "(not $enable_hover_event_mapping)",
+        "to_button_id": "$toggle_hover_event_mapping",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id":"button.menu_alternate_tab_left",
+        "to_button_id":"button.controller_select",
+        "mapping_type":"global"
+      },
+      {
+        "from_button_id":"button.menu_alternate_tab_right",
+        "to_button_id":"button.controller_select",
+        "mapping_type":"global"
+      },
+      {
+        "from_button_id":"button.menu_autocomplete",
+        "to_button_id":"button.menu_select",
+        "mapping_type":"global"
+      }
     ]
   },
 
@@ -255,7 +307,50 @@
   //---------------------------------
 
   "recipe_toggle_furnace@quartz_toggles.recipe_toggle_view_template":{
-    "$toggle_view_binding_name":"recipe_furnace_toggle",
+    "$toggle_view_binding_name":"recipe_furnace_toggle"
+  },
+
+  //------------------------------------
+  // Stonecutter & Loom layout toggle
+  //------------------------------------
+
+  "bedrock_large_toggle@quartz_toggles.recipe_toggle_view_template":{
+    "$book_type":"crafting_paper",
+    "$toggle_view_binding_name":"left_panel_toggle"
+  },
+
+  //------------------
+  // Anim Toggle
+  //------------------
+
+  "anim_toggle@common_toggles.switch_toggle":{
+    "$is_déesse_ui_pack|default":false,
+    "$is_dimz_advanced_container|default":false,
+    "anchor_from":"top_right",
+    "anchor_to":"top_right",
+    "layer": 3,
+    "size": [17,17],
+    "$anim_toggle_offset|default":[16,23],
+    "offset": "$anim_toggle_offset",
+    "$toggle_name":"quartz_anim_toggle",
+    "$toggle_view_binding_name":"quartz_anim_toggle_state",
+    "$default_border_visible": false,
+    "$hover_border_visible": false,
+    "$hover_texture":"textures/ui/recipe/anim_toggle_off",
+    "$default_texture":"textures/ui/recipe/anim_toggle_on",
+    "$pressed_no_hover_texture":"textures/ui/recipe/anim_toggle_off_hover",
+    "$pressed_texture": "textures/ui/recipe/anim_toggle_on_hover",
+    "ignored": "$pocket_screen",
+    "variables":[
+      {
+        "requires": "$is_déesse_ui_pack",
+        "$anim_toggle_offset|default":[20,23]
+      },
+      {
+        "requires": "$is_dimz_advanced_container",
+        "$anim_toggle_offset|default":[19,43]
+      }
+    ],
     "$button_mappings": [
       {
         "from_button_id": "button.menu_select",
@@ -293,81 +388,20 @@
         "mapping_type": "pressed"
       },
       {
+        "ignored":"(not $mouse)",
+        "from_button_id":"key.emote",
+        "to_button_id":"button.menu_ok",
+        "mapping_type":"global"
+      },
+      {
+        "from_button_id":"button.controller_secondary_select_left",
+        "to_button_id":"button.controller_select",
+        "mapping_type":"global"
+      },
+      {
         "from_button_id":"button.controller_secondary_select_right",
         "to_button_id":"button.controller_select",
         "mapping_type":"global"
-      }
-    ]
-  },
-
-  //------------------------------------
-  // Stonecutter & Loom layout toggle
-  //------------------------------------
-
-  "bedrock_large_toggle@quartz_toggles.recipe_toggle_template_crafting_paper":{
-    "$book_toggle_name":"left_panel_toggle",
-    "$toggle_view_binding_name":"left_panel_toggle",
-    "layer": 3,
-
-    "$use_custom_view_toggle_bindings":true,
-
-    "$closed_book_toggle_state_binding_name":"(not #toggle_state)",
-    "$closed_book_toggle_group_forced_index":0,
-    "$closed_book_tts": "", // placeholder
-
-    "$closed_book_visibility_bindings":[
-      {
-        "binding_type": "view",
-        "source_control_name": "left_panel_toggle",
-        "source_property_name": "(not #toggle_state)",
-        "target_property_name": "#visible"
-      }
-    ],
-
-    "$open_book_toggle_state_binding_name":"#toggle_state",
-    "$open_book_toggle_group_forced_index":1,
-    "$open_book_tts":"", // placeholder
-
-    "$open_book_visibility_bindings":[
-      {
-        "binding_type": "view",
-        "source_control_name": "left_panel_toggle",
-        "source_property_name": "#toggle_state",
-        "target_property_name": "#visible"
-      }
-    ]
-  },
-
-  //------------------
-  // Anim Toggle
-  //------------------
-
-  "anim_toggle@common_toggles.switch_toggle":{
-    "$is_déesse_ui_pack|default":false,
-    "$is_dimz_advanced_container|default":false,
-    "anchor_from":"top_right",
-    "anchor_to":"top_right",
-    "layer": 3,
-    "size": [17,17],
-    "$anim_toggle_offset|default":[16,23],
-    "offset": "$anim_toggle_offset",
-    "$toggle_name":"quartz_anim_toggle",
-    "$toggle_view_binding_name":"quartz_anim_toggle_state",
-    "$default_border_visible": false,
-    "$hover_border_visible": false,
-    "$hover_texture":"textures/ui/recipe/anim_toggle_off",
-    "$default_texture":"textures/ui/recipe/anim_toggle_on",
-    "$pressed_no_hover_texture":"textures/ui/recipe/anim_toggle_off_hover",
-    "$pressed_texture": "textures/ui/recipe/anim_toggle_on_hover",
-    "ignored": "$pocket_screen",
-    "variables":[
-      {
-        "requires": "$is_déesse_ui_pack",
-        "$anim_toggle_offset|default":[20,23]
-      },
-      {
-        "requires": "$is_dimz_advanced_container",
-        "$anim_toggle_offset|default":[19,43]
       }
     ]
   },

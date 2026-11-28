@@ -294,7 +294,8 @@
     "size": ["default",10],
     "anchor_from":"top_left",
     "anchor_to":"top_left",
-    "offset": [73,20]
+    "offset": [73,20],
+    "max_size": [70,"100%"]
   },
 
   "container_overlay_images":{
@@ -587,5 +588,16 @@
         "control_name": "toolbar_panel"
       }
     ]
+  },
+
+  //-------------------
+  // Controller
+  //-------------------
+
+  "recipe_book/gamepad_helper_bumpers":{
+    "size": [16,178],
+    "anchor_from":"top_left",
+    "anchor_to":"top_right",
+    "offset": [0,-20]
   }
 }

@@ -16,6 +16,13 @@
     "$hover_border_visible": false,
     "$show_white_border":false
   },
+
+  "gamepad_helper_bumpers":{
+    "$left_bumper_anchor_from|default": "top_left",
+    "$left_bumper_anchor_to|default": "top_left",
+    "$right_bumper_anchor_from|default": "bottom_left",
+    "$right_bumper_anchor_to|default": "bottom_left"
+  },
   
   "cell_image":{
     "$lock_theme|default":false,

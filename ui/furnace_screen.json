@@ -561,5 +561,18 @@
         "target_property_name": "#visible"
       }
     ]
+  },
+
+
+  //-------------------
+  // Controller
+  //-------------------
+
+  "recipe_book_panel/gamepad_helper_bumpers":{
+    "visible": "$is_furnace_screen",
+    "size": [16,178],
+    "anchor_from":"top_left",
+    "anchor_to":"top_right",
+    "offset": [0,-20]
   }
 }
