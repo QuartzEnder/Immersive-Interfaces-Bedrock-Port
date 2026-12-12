@@ -32,3 +32,10 @@
 - the slots still compare in the brewing stand screen with Déesse UI
 - modified the texture of the recipe book ingredient cells that could appear on controller so as to be transparent
 - aligned the search bar in the recipe book of the furnace screen
+
+
+## Version 0.10.1
+
+### Feature Changes
+
+- the minimum required version is now 26.70 (Deep Freeze Drop)
