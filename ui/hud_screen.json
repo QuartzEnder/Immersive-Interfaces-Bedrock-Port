@@ -77,14 +77,14 @@
   "exp_progress_bar_and_hotbar/resizing_xp_bar_with_hotbar/empty_progress_bar/full_progress_bar/progress_bar_nub/horse_jump_rend/dash_rend":{
     "anchor_from":"center",
     "anchor_to":"center",
-    "size": "$xp_bar_size"
-    /*"modifications":[
+    "size": "$xp_bar_size",
+    "modifications":[
       {
         "array_name":"controls",
         "operation":"insert_back",
         "value":{"hotbar_overlay@quartz_gui.hotbar_overlay":{}}
       }
-    ]*/
+    ]
   },
 
   "exp_progress_bar_and_hotbar/resizing_xp_bar_with_hotbar/empty_progress_bar/full_progress_bar/progress_bar_nub/horse_jump_rend/dash_rend/hotbar":{
@@ -104,14 +104,14 @@
   "exp_progress_bar_and_hotbar/resizing_hotbar_no_xp_bar/horse_jump_rend/dash_rend":{
     "anchor_from":"center",
     "anchor_to":"center",
-    "size": "$xp_bar_size"
-    /*"modifications":[
+    "size": "$xp_bar_size",
+    "modifications":[
       {
         "array_name":"controls",
         "operation":"insert_back",
         "value":{"hotbar_overlay_no_xp@quartz_gui.hotbar_overlay_no_xp":{}}
       }
-    ]*/
+    ]
   },
 
   "exp_progress_bar_and_hotbar/resizing_hotbar_no_xp_bar/horse_jump_rend/dash_rend/hotbar":{
@@ -121,19 +121,20 @@
   "exp_progress_bar_and_hotbar/resizing_hotbar_locator_bar":{
     "anchor_from":"center",
     "anchor_to":"center",
-    "size": "$xp_bar_size"
-    /*"modifications":[
+    "size": "$xp_bar_size",
+    "modifications":[
       {
         "array_name":"controls",
         "operation":"insert_back",
         "value":{"hotbar_overlay_no_xp@quartz_gui.hotbar_overlay_no_xp":{}}
       }
-    ]*/
-  },
+    ]
+  }
 
-  // Tests
+  // DEBUG
+  // To make it look like you're on touch, but it still doesn't give you the needed values - De-comment to enable
 
-  "hotbar_elipses_button":{
+  /*"hotbar_elipses_button":{
     "bindings":[]
   },
 
@@ -147,5 +148,5 @@
 
   "hotbar_elipses_panel_right_content":{
     "bindings":[]
-  }
+  }*/
 }
