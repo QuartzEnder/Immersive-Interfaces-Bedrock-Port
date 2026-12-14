@@ -4,7 +4,8 @@
   "hud_screen":{
     "$xp_bar_size":[182,8],
     "$all_hotbar_offset":[0,2],
-    "$hotbar_grid_offset":[4,14]
+    "$hotbar_grid_offset":[4,14],
+    "$touch":true
   },
 
   //--------------------------
@@ -76,14 +77,14 @@
   "exp_progress_bar_and_hotbar/resizing_xp_bar_with_hotbar/empty_progress_bar/full_progress_bar/progress_bar_nub/horse_jump_rend/dash_rend":{
     "anchor_from":"center",
     "anchor_to":"center",
-    "size": "$xp_bar_size",
-    "modifications":[
+    "size": "$xp_bar_size"
+    /*"modifications":[
       {
         "array_name":"controls",
         "operation":"insert_back",
         "value":{"hotbar_overlay@quartz_gui.hotbar_overlay":{}}
       }
-    ]
+    ]*/
   },
 
   "exp_progress_bar_and_hotbar/resizing_xp_bar_with_hotbar/empty_progress_bar/full_progress_bar/progress_bar_nub/horse_jump_rend/dash_rend/hotbar":{
@@ -103,14 +104,14 @@
   "exp_progress_bar_and_hotbar/resizing_hotbar_no_xp_bar/horse_jump_rend/dash_rend":{
     "anchor_from":"center",
     "anchor_to":"center",
-    "size": "$xp_bar_size",
-    "modifications":[
+    "size": "$xp_bar_size"
+    /*"modifications":[
       {
         "array_name":"controls",
         "operation":"insert_back",
         "value":{"hotbar_overlay_no_xp@quartz_gui.hotbar_overlay_no_xp":{}}
       }
-    ]
+    ]*/
   },
 
   "exp_progress_bar_and_hotbar/resizing_hotbar_no_xp_bar/horse_jump_rend/dash_rend/hotbar":{
@@ -120,13 +121,31 @@
   "exp_progress_bar_and_hotbar/resizing_hotbar_locator_bar":{
     "anchor_from":"center",
     "anchor_to":"center",
-    "size": "$xp_bar_size",
-    "modifications":[
+    "size": "$xp_bar_size"
+    /*"modifications":[
       {
         "array_name":"controls",
         "operation":"insert_back",
         "value":{"hotbar_overlay_no_xp@quartz_gui.hotbar_overlay_no_xp":{}}
       }
-    ]
+    ]*/
+  },
+
+  // Tests
+
+  "hotbar_elipses_button":{
+    "bindings":[]
+  },
+
+  "hotbar_panel_pocket/hotbar_elipses_panel_left":{
+    "bindings":[]
+  },
+
+  "hotbar_panel_pocket/hotbar_elipses_panel_right":{
+    "bindings":[]
+  },
+
+  "hotbar_elipses_panel_right_content":{
+    "bindings":[]
   }
 }

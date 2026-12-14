@@ -665,6 +665,11 @@
     "texture": "textures/ui/hud/hotbar_overlay_no_xp"
   },
 
+  "hotbar_overlay_anchor":{
+    "type":"panel",
+    "size": [0,35]
+  },
+
   //---------------------------
   // Mounts Screen Elements
   //---------------------------
