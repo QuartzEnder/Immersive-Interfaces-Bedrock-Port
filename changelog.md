@@ -39,3 +39,11 @@
 ### Feature Changes
 
 - the minimum required version is now 26.70 (Deep Freeze Drop)
+
+
+## VERSION 0.11.0
+
+### Bug Fixes
+
+- the hotbar overlay actually scales correctly with touch controls
+- fixed offsets of various elements related to the hotbar when the locator bar is active

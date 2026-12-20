@@ -5,7 +5,10 @@
     "$xp_bar_size":[182,8],
     "$all_hotbar_offset":[0,2],
     "$hotbar_grid_offset":[4,14],
-    "$touch":true
+    "$touch":true,
+    "$locator_bar_size":["100%sm - 12px",5],
+    "$hotbar_with_locator_bar_offset":[0,-2],
+    "$overlay_offset_with_locator_bar":[0,9.5]
   },
 
   //--------------------------
@@ -35,6 +38,10 @@
 
   "hotbar_slot_selected_image":{
     "size": [24,24]
+  },
+
+  "progress_text_label":{
+    "offset": [0,3.5]
   },
 
   //---------------------------------
@@ -122,26 +129,36 @@
     "anchor_from":"center",
     "anchor_to":"center",
     "size": "$xp_bar_size",
+    "offset": "$hotbar_with_locator_bar_offset",
     "modifications":[
       {
         "array_name":"controls",
         "operation":"insert_back",
-        "value":{"hotbar_overlay_no_xp@quartz_gui.hotbar_overlay_no_xp":{}}
+        "value":{"hotbar_overlay@quartz_gui.hotbar_overlay":{"offset":"$overlay_offset_with_locator_bar"}}
       }
     ]
+  },
+
+  "exp_progress_bar_and_hotbar/resizing_hotbar_locator_bar/locator_bar":{
+    "size": "$locator_bar_size"
   },
 
   "exp_progress_bar_and_hotbar_pocket/resizing_locator_bar":{
     "anchor_from":"center",
     "anchor_to":"center",
     "size": "$xp_bar_size",
+    "offset": "$hotbar_with_locator_bar_offset",
     "modifications":[
       {
         "array_name":"controls",
         "operation":"insert_back",
-        "value":{"hotbar_overlay_no_xp@quartz_gui.hotbar_overlay_no_xp":{}}
+        "value":{"hotbar_overlay@quartz_gui.hotbar_overlay":{"offset":"$overlay_offset_with_locator_bar"}}
       }
     ]
+  },
+
+  "exp_progress_bar_and_hotbar_pocket/resizing_locator_bar/locator_bar":{
+    "size": "$locator_bar_size"
   }
 
   // DEBUG
