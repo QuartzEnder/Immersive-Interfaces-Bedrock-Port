@@ -40,7 +40,6 @@
 
 - the minimum required version is now 26.70 (Deep Freeze Drop)
 
-
 ## VERSION 0.11.0
 
 ### Bug Fixes
