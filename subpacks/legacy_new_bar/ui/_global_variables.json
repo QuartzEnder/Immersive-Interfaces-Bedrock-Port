@@ -1,0 +1,24 @@
+{
+  "$debug_release_immersive_interfaces_quartz":false,
+
+  "$is_quartz_immersive_interfaces_pack":true, // Use these for compatibility with your packs
+  "$is_quartzender_pack":true,
+  "$is_quartzender_gui_pack":true,
+  "$immersive_interfaces_subpack":"legacy_new_bar",
+  "$new_hotbar":false,
+
+  "$creative_label_colour":[0.3,0.3,0.3],
+  "$generic_main_title_colour":[0.518,0.553,0.553],
+  "$generic_shadow_title_colour":[0.941,0.969,0.965],
+  "$container_title_font":"default",
+  "$pocket_scroll_size":["80%","80%"], // Unused - Derived from GUI Revision Expanded
+  "$quartz_grey_colour":[0.667,0.667,0.667],
+
+  // Vanilla // 
+
+  "$enchanting_cost_fail_color":[0.251,0.498,0.063],
+
+  // Preserved Déesse UI values //
+
+  "$preserved_oreui_default_text_color":[0.117,0.117,0.121]
+}

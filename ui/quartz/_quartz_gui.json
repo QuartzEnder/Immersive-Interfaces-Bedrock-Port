@@ -680,7 +680,8 @@
         "source_property_name": "('#size_overlay_pocket_' + #is_pocket_hotbar)",
         "target_property_name": "#size_binding_x_absolute"
       }
-    ]
+    ],
+    "ignored": "(not $new_hotbar)"
   },
 
   "hotbar_overlay_no_xp@quartz_gui.hotbar_overlay":{

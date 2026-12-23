@@ -1,0 +1,7 @@
+{
+  "namespace": "hud",
+
+  "start_cap_image":{
+    "texture": "textures/ui/hotbar_end_cap"
+  }
+}

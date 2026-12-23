@@ -4,6 +4,8 @@
   "$is_quartz_immersive_interfaces_pack":true, // Use these for compatibility with your packs
   "$is_quartzender_pack":true,
   "$is_quartzender_gui_pack":true,
+  "$immersive_interfaces_subpack":"legacy",
+  "$new_hotbar":false,
 
   "$creative_label_colour":[0.3,0.3,0.3],
   "$generic_main_title_colour":[0.518,0.553,0.553],
