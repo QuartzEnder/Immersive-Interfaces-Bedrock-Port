@@ -42,6 +42,10 @@
 
 ## VERSION 0.11.0
 
+### New Features
+
+- the legacy hotbar can now be chosen through subpacks: either choose to have the legacy hotbar with the vanilla xp bar, or with the new xp bar, or stick with the new hotbar altogether
+
 ### Bug Fixes
 
 - the hotbar overlay actually scales correctly with touch controls

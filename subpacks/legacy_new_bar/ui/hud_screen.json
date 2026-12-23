@@ -1,0 +1,168 @@
+{
+  "namespace": "hud",
+
+  "hud_screen":{
+    "$xp_bar_size":[182,8],
+    "$all_hotbar_offset":[0,2],
+    "$hotbar_grid_offset":[4,14],
+    "$touch":true,
+    "$locator_bar_size":["100%sm - 12px",5],
+    "$hotbar_with_locator_bar_offset":[0,-2],
+    "$overlay_offset_with_locator_bar":[0,9.5]
+  },
+
+  //--------------------------
+  // Hotbar
+  //--------------------------
+
+  "root_panel":{
+    "$xp_control_offset|default": [0,-11.5]
+  },
+
+  "centered_gui_elements_at_bottom_middle":{
+    "offset": "$all_hotbar_offset"
+  },
+  
+  "centered_gui_elements_at_bottom_middle_touch":{
+    "offset": "$all_hotbar_offset"
+  },
+
+  "start_cap_image":{
+    "texture": "textures/ui/hotbar_end_cap"
+  },
+
+  "hotbar_renderer":{
+    "$hotbar_renderer_size|default": [20,22],
+    "layer": 0
+  },
+
+  "hotbar_slot_selected_image":{
+    "size": [24,24]
+  },
+
+  "progress_text_label":{
+    "offset": [0,3.5]
+  },
+
+  //---------------------------------
+  // Progress Bars
+  //--------------------------------
+
+  "empty_progress_bar":{
+    "texture": "textures/ui/progress_bars/progress_bar_empty"
+  },
+
+  "full_progress_bar":{
+    "texture": "textures/ui/progress_bars/progress_bar_full_hud",
+    "clip_pixelperfect": true
+  },
+
+  "progress_bar_nub":{
+    "alpha": 0
+  },
+
+  // Whoever designed this tree, may you have warm pillows
+
+  "exp_progress_bar_and_hotbar/resizing_xp_bar_with_hotbar/empty_progress_bar":{
+    "size": "$xp_bar_size"
+  },
+
+  "exp_progress_bar_and_hotbar/resizing_xp_bar_with_hotbar/empty_progress_bar/full_progress_bar":{
+    "size": "$xp_bar_size"
+  },
+
+  "exp_progress_bar_and_hotbar/resizing_xp_bar_with_hotbar/empty_progress_bar/full_progress_bar/progress_bar_nub":{
+    "size": "$xp_bar_size" // Since I made it invisible it doesn't have any use but I'll still keep it
+  },
+
+  "exp_progress_bar_and_hotbar/resizing_xp_bar_with_hotbar/empty_progress_bar/full_progress_bar/progress_bar_nub/horse_jump_rend":{
+    "anchor_from":"center",
+    "anchor_to":"center",
+    "size": "$xp_bar_size"
+  },
+
+  "exp_progress_bar_and_hotbar/resizing_xp_bar_with_hotbar/empty_progress_bar/full_progress_bar/progress_bar_nub/horse_jump_rend/dash_rend":{
+    "anchor_from":"center",
+    "anchor_to":"center",
+    "size": "$xp_bar_size"
+  },
+
+  "exp_progress_bar_and_hotbar/resizing_xp_bar_with_hotbar/empty_progress_bar/full_progress_bar/progress_bar_nub/horse_jump_rend/dash_rend/hotbar":{
+    "offset": "$hotbar_grid_offset"
+  },
+
+  // No Xp Bar
+
+  "exp_progress_bar_and_hotbar/resizing_hotbar_no_xp_bar":{
+    "size": "$xp_bar_size"
+  },
+
+  "exp_progress_bar_and_hotbar/resizing_hotbar_no_xp_bar/horse_jump_rend":{
+    "size": "$xp_bar_size"
+  },
+
+  "exp_progress_bar_and_hotbar/resizing_hotbar_no_xp_bar/horse_jump_rend/dash_rend":{
+    "anchor_from":"center",
+    "anchor_to":"center",
+    "size": "$xp_bar_size"
+  },
+
+  "exp_progress_bar_and_hotbar/resizing_hotbar_no_xp_bar/horse_jump_rend/dash_rend/hotbar":{
+    "offset": "$hotbar_grid_offset"
+  },
+
+  "exp_progress_bar_and_hotbar/resizing_hotbar_locator_bar":{
+    "anchor_from":"center",
+    "anchor_to":"center",
+    "size": "$xp_bar_size",
+    "offset": "$hotbar_with_locator_bar_offset"
+    /*"modifications":[
+      {
+        "array_name":"controls",
+        "operation":"insert_back",
+        "value":{"hotbar_overlay@quartz_gui.hotbar_overlay":{"offset":"$overlay_offset_with_locator_bar"}}
+      }
+    ]*/
+  },
+
+  "exp_progress_bar_and_hotbar/resizing_hotbar_locator_bar/locator_bar":{
+    "size": "$locator_bar_size"
+  },
+
+  "exp_progress_bar_and_hotbar_pocket/resizing_locator_bar":{
+    "anchor_from":"center",
+    "anchor_to":"center",
+    "size": "$xp_bar_size",
+    "offset": "$hotbar_with_locator_bar_offset"
+    /*"modifications":[
+      {
+        "array_name":"controls",
+        "operation":"insert_back",
+        "value":{"hotbar_overlay@quartz_gui.hotbar_overlay":{"offset":"$overlay_offset_with_locator_bar"}}
+      }
+    ]*/
+  },
+
+  "exp_progress_bar_and_hotbar_pocket/resizing_locator_bar/locator_bar":{
+    "size": "$locator_bar_size"
+  }
+
+  // DEBUG
+  // To make it look like you're on touch, but it still doesn't give you the needed values - De-comment to enable
+
+  /*"hotbar_elipses_button":{
+    "bindings":[]
+  },
+
+  "hotbar_panel_pocket/hotbar_elipses_panel_left":{
+    "bindings":[]
+  },
+
+  "hotbar_panel_pocket/hotbar_elipses_panel_right":{
+    "bindings":[]
+  },
+
+  "hotbar_elipses_panel_right_content":{
+    "bindings":[]
+  }*/
+}
