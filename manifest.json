@@ -1,7 +1,7 @@
 {
     "format_version": 2,
     "header": {
-        "description": "By §9Shrimpsnail§r (original designs) and §bQuartzEnder§r (Bedrock Port)\nThis resource pack revamps the grey boxes you're always looking at into something with a bit more personality, with small pixel art scenes of what you're looking at.",
+        "description": "By §9Shrimpsnail§r (original designs) and §bQuartzEnder§r (Bedrock Port)\n§7This resource pack revamps the grey boxes you're always looking at into something with a bit more personality, with small pixel art scenes of what you're looking at.§r",
         "name": "Immersive Interfaces 0.11.0",
         "uuid": "b73161be-f069-4b53-9f1c-bbce99e962e8",
         "min_engine_version": [1,26,70],
